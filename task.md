@@ -1,0 +1,27 @@
+- [x] Initialize Python Virtual Environment and Backend Directory
+- [x] Create Backend Files (`requirements.txt`, `database.py`, `vector_store.py`, `graph.py`, `nodes.py`, `main.py`)
+- [x] Test Backend LangGraph execution and SQLite integration
+- [x] Initialize Frontend React/Vite Project and Setup Vanilla CSS styling
+- [x] Create Frontend Components (`ApiKeyInput.tsx`, `ArticleInput.tsx`, `GraphVisualization.tsx`, `RecommendationCard.tsx`, `HistoryPanel.tsx`)
+- [x] Verify End-to-End SSE streaming and final dashboard layout
+- [x] Refactored backend structure to flatter layout (main.py, db.py, requirements.txt, agents/graph.py, routes/analyze.py)
+- [x] Wired real structured output LLM calls into graph nodes
+- [x] Integrated fallback keyword-based heuristics for local testing without keys
+- [x] Configured SQLite persistence with raw sqlite3 driver
+- [x] Completed environment variable (.env) integration
+- [x] Rewired frontend to match updated endpoints and SSE schemas
+- [x] Decoupled Postgres storage (Supabase ready) using SQLAlchemy ORM
+- [x] Set up Alembic database migrations and initial migration script
+- [x] Implemented local HuggingFace CPU-based sentence-transformers embeddings
+- [x] Decoupled ChromaDB vector store server connection
+- [x] Added Supabase Auth JWT token signature verification middleware
+- [x] Integrated slowapi rate limiter using Upstash Redis
+- [x] Added Upstash Redis caching for yfinance queries (1-hour TTL)
+- [x] Integrated Sentry error monitoring and Langfuse LLM callbacks
+- [x] Configured structured JSON logging formatter
+- [x] Dockerized frontend, backend, and ChromaDB server
+- [x] Configured docker-compose orchestrations
+- [x] Created GitHub Actions CI/CD pipeline
+- [x] Documented limits of integrated free services in LIMITS.md
+- [x] Integrated Google Gemini as the default recommended free LLM engine option and updated frontend forms
+- [x] Integrated DeepSeek and OpenRouter as free/low-cost LLM provider options and updated frontend forms
